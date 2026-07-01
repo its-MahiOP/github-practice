@@ -4,8 +4,14 @@ git init
 # 2. every time to add
 git add .
 
-
+# 3. to commit every time
 git commit -m "first commit"
+
+# 4. change branch from master to main
 git branch -M main
+
+# 5. 
 git remote add origin https://github.com/its-MahiOP/github-practice.git
+
+# 6. p
 git push -u origin main
