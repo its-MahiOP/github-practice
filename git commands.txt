@@ -13,5 +13,8 @@ git branch -M main
 # 5. only one time to select the repo destination
 git remote add origin https://github.com/its-MahiOP/github-practice.git
 
-# 6. push to the repo
+# 6. push to origin main (only one time use it)
 git push -u origin main
+
+# 7. push every time
+git push
