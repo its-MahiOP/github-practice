@@ -10,8 +10,8 @@ git commit -m "first commit"
 # 4. change branch from master to main
 git branch -M main
 
-# 5. 
+# 5. only one time to select the repo destination
 git remote add origin https://github.com/its-MahiOP/github-practice.git
 
-# 6. p
+# 6. push to the repo
 git push -u origin main
